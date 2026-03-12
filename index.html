@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador Inteligente de Benefícios</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f8;
+      color: #1f2937;
+    }
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 30px;
+    }
+    .header {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      margin-bottom: 25px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    h2 {
+      margin-top: 0;
+    }
+    .benefit {
+      margin-bottom: 18px;
+      padding: 12px;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+    }
+    .slider {
+      width: 100%;
+    }
+    .summary {
+      font-size: 18px;
+      margin-top: 15px;
+    }
+    .alert {
+      background: #fff7ed;
+      color: #9a3412;
+      padding: 12px;
+      border-radius: 10px;
+      margin-top: 12px;
+    }
+    .tag {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 6px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      margin-right: 8px;
+      margin-bottom: 8px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 20px;
+      border: none;
+      background: #2563eb;
+      color: white;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Simulador Inteligente de Escolha de Benefícios</h1>
+      <p>Monte sua combinação ideal com base no seu perfil e veja o impacto financeiro do seu pacote.</p>
+      <span class="tag">Perfil sugerido: Família com dependentes</span>
+      <span class="tag">Proteção recomendada</span>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Distribuição de Pontos</h2>
+
+        <div class="benefit">
+          <strong>Plano de Saúde</strong><br>
+          Upgrade Médio
+        </div>
+
+        <div class="benefit">
+          <strong>Plano Odonto</strong><br>
+          Upgrade Superior
+        </div>
+
+        <div class="benefit">
+          <strong>Seguro de Vida</strong><br>
+          <input type="range" min="25" max="36" value="30" class="slider">
+          30x salário
+        </div>
+
+        <div class="benefit">
+          <strong>Vale Alimentação</strong><br>
+          <input type="range" min="810" max="1500" value="950" class="slider">
+          R$ 950
+        </div>
+
+        <div class="benefit">
+          <strong>Auxílio Farmácia</strong><br>
+          120 pontos
+        </div>
+
+        <button>Gerar nova recomendação</button>
+      </div>
+
+      <div class="card">
+        <h2>Resumo Inteligente</h2>
+        <div class="summary">
+          <strong>Pontos Utilizados:</strong> 1.420 / 1.500
+        </div>
+        <div class="summary">
+          <strong>Investimento Empresa:</strong> R$ 2.380/mês
+        </div>
+        <div class="summary">
+          <strong>Valor estimado no mercado:</strong> R$ 3.150/mês
+        </div>
+
+        <div class="alert">
+          ⚠️ Seu perfil indica alta aderência a proteção familiar. Recomendamos manter seguro em 30x ou superior.
+        </div>
+
+        <div class="alert">
+          💡 Você ainda possui 80 pontos disponíveis que podem ser direcionados para mobilidade ou reembolso flex.
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
